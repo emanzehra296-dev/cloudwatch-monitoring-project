@@ -170,7 +170,7 @@ chmod +x stress-test.sh
 ![CloudWatch Dashboard](./screenshots/Dashboard.png)
 
 **Alert Email:**
-![SNS Alert Email](./screenshots/sns-alert-email.png)
+![SNS Alert Email](./screenshots/sns-alert-email.jpeg)
 
 ---
 
